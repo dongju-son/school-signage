@@ -122,7 +122,7 @@
 </div>
 
 <script>
-  const SLIDE_DURATION = 5000;
+  const SLIDE_DURATION =10000;
   const REFRESH_INTERVAL = 60000;
   const REQUEST_TIMEOUT = 10000;
   const WORKER = 'https://notion-proxy.dongju1240.workers.dev';
@@ -300,8 +300,7 @@
     const bar = $('progress');
     bar.style.width = '0%';
     progressAnim = bar.animate([{width:'0%'},{width:'100%'}], {duration:SLIDE_DURATION, easing:'linear', fill:'forwards'});
-    if(slides.length > 1) slideTimer = setTimeout(nextSlide, immediate ? 250 : SLIDE_DURATION);
-  }
+    if(slides.length > 1) slideTimer = setTimeout(nextSlide, SLIDE_DURATION);
 
   function updateClock(){
     const now = new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Seoul'}));
