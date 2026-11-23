@@ -301,7 +301,8 @@
     bar.style.width = '0%';
     progressAnim = bar.animate([{width:'0%'},{width:'100%'}], {duration:SLIDE_DURATION, easing:'linear', fill:'forwards'});
     if(slides.length > 1) slideTimer = setTimeout(nextSlide, SLIDE_DURATION);
-
+  }
+    
   function updateClock(){
     const now = new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Seoul'}));
     $('clock').textContent = `${String(now.getHours()).padStart(2,'0')}:${String(now.getMinutes()).padStart(2,'0')}`;
